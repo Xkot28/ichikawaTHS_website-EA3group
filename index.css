@@ -116,8 +116,6 @@ h2 {
     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
 
-
-
 /* Blog Specific Styles */
 .blog-body {
     background: #f0f2f5;
@@ -141,6 +139,14 @@ main#blog-list {
     max-width: 700px; /* Increased max-width for blog posts */
     margin: 30px auto;
     padding: 0 20px;
+}
+
+main#blog-list img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border-radius: 10px;
 }
 
 .post {
@@ -253,7 +259,11 @@ main#blog-list {
 /* Overwrite for blog index.html from build_blog.py*/
 .post-body { white-space: pre-wrap; word-wrap: break-word; line-height: 1.6; }
 
-
+/* Scroll-driven Fade-in (Overall Application) */
+main > h2,
+main > p,
+.timeline-item,
+main#blog-list > article,
 .fade-in {
     /* スクロールに合わせてアニメーションさせる設定 */
     animation: fadeIn linear both;
@@ -328,6 +338,19 @@ main#blog-list {
         padding: 0 14px;
     }
 
+    main#blog-list article {
+        margin-bottom: 28px !important;
+        padding-bottom: 16px !important;
+    }
+
+    main#blog-list h2 {
+        font-size: 1.25rem;
+    }
+
+    .post-body {
+        font-size: 0.95rem;
+    }
+
     .timeline {
         margin: 40px auto;
         padding-left: 72px;
@@ -356,10 +379,11 @@ main#blog-list {
     }
 
     main img,
+    main#blog-list img,
     .post img {
         max-width: 100%;
         height: auto;
-        max-height: 320px;
+        max-height: 300px;
     }
 
     #back-to-top {
