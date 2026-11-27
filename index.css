@@ -302,3 +302,71 @@ main#blog-list {
 #back-to-top:hover {
     background: #b21f1f;
 }
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    nav {
+        padding: 0.75rem 0.5rem;
+    }
+
+    nav a {
+        margin: 0 10px;
+        font-size: 0.9rem;
+    }
+
+    header {
+        padding: 56px 16px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    main,
+    main#blog-list {
+        margin: 24px auto;
+        padding: 0 14px;
+    }
+
+    .timeline {
+        margin: 40px auto;
+        padding-left: 72px;
+    }
+
+    .timeline::before {
+        left: 14px;
+        width: 28px;
+    }
+
+    .timeline::after {
+        bottom: -28px;
+        left: 4px;
+        border-width: 28px 24px 0 24px;
+    }
+
+    .timeline-item::before {
+        left: -58px;
+        top: 22px;
+        width: 14px;
+        height: 14px;
+    }
+
+    .timeline-date {
+        font-size: 1.05rem;
+    }
+
+    main img,
+    .post img {
+        max-width: 100%;
+        height: auto;
+        max-height: 320px;
+    }
+
+    #back-to-top {
+        right: 16px;
+        bottom: 16px;
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
